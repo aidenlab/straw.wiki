@@ -1,5 +1,5 @@
 # Extract data quickly from Hi-C files via straw
-<img src="https://github.com/theaidenlab/straw/wiki/images/straw_small.jpg" alt="StrawLogo" style="width: 25px;" width=100/> Straw is a fast implementation of reading/dump for .hic files. It is currently primarily written in C++, with support for R and Python. We are working on an all-Python API.
+<img src="https://github.com/theaidenlab/straw/wiki/images/straw_small.jpg" alt="StrawLogo" style="width: 200px;" width=200/> Straw is a fast implementation of reading/dump for .hic files. It is currently primarily written in C++, with support for R and Python. We are working on an all-Python API.
  
 Straw works by reading the .hic file, finding the appropriate matrix and slice
 of data, and printing the text in sparse upper triangular format.
