@@ -1,5 +1,5 @@
+<img src="https://github.com/theaidenlab/straw/wiki/images/straw2.png" alt="StrawLogo" align=center /> 
 
-<img src="https://github.com/theaidenlab/straw/wiki/images/straw2.png" alt="StrawLogo"  /> 
 Straw is a fast implementation of reading/dump for .hic files. It is currently primarily written in C++, with support for R and Python. We are working on an all-Python API.
 
 Straw works by reading the .hic file, finding the appropriate matrix and slice
