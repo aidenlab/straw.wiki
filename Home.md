@@ -2,18 +2,14 @@
 <img src="https://github.com/theaidenlab/straw/wiki/images/straw2.png" alt="StrawLogo" align=center /> 
 </p>
 ---
-Straw is a fast implementation of reading/dump for .hic files. It is currently primarily written in C++, with support for R and Python. We are working on an all-Python API.
+Straw is a fast implementation of reading/dump for .hic files. It is currently primarily written in [C++](C-plus-plus), with support for [R](R) and [Python](Python). We are working on an all-Python API.
 
 Straw works by reading the .hic file, finding the appropriate matrix and slice
-of data, and printing the text in sparse upper triangular format.
-
-It is not as fully featured as the Java [Juicebox command line tools](http://aidenlab.org/commandlinetools/docs.html);
+of data, and printing the text in sparse upper triangular format.  It is not as fully featured as the Java [Juicebox command line tools](http://aidenlab.org/commandlinetools/docs.html);
 in particular, it doesn't store the pointer data for all the matrices, only
 the one queried. It also doesn't currently support reading from a URL rather
 than a local file. Future versions may look more like the Java implementation. 
 Currently only supporting matrices (not vectors).
-
-Please see the sections on compiling for [C++](C-plus-plus), [Python](Python), and [R](R).
 
 For questions, please use
 [the Google Group](https://groups.google.com/forum/#!forum/3d-genomics).
