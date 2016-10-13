@@ -2,6 +2,7 @@
 straw has been compiled with g++ 4.2.1; presumably higher versions of g++ are also supported, and lower versions may work as well.
 
 straw must be compiled with the -lz flag to include the zlib.h library: 
+ 
 `g++ -lz -o straw main.cpp straw.cpp`
 
 Users have also reported needing to use this flag to compile: `-std=c++11`
