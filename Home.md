@@ -13,7 +13,7 @@ the one queried. It also doesn't currently support reading from a URL rather
 than a local file. Future versions may look more like the Java implementation. 
 Currently only supporting matrices (not vectors).
 
-Please see the below sections on compiling for [C++](#C), [Python](#Python), and [R](#R).
+Please see the sections on compiling for [C++](C-plus-plus), [Python](Python), and [R](R).
 
 For questions, please use
 [the Google Group](https://groups.google.com/forum/#!forum/3d-genomics).
