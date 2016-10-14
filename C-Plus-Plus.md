@@ -14,7 +14,6 @@ Usage:
    
    `straw <NONE/VC/VC_SQRT/KR> <hicFile> <chr1>[:x1:x2] <chr2>[:y1:y2] <BP/FRAG> <binsize>`
 
-# Examples
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
    
    `straw NONE HIC001.hic X X BP 1000000`
