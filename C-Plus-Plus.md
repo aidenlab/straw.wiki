@@ -5,8 +5,9 @@ straw must be compiled with the -lz flag to include the zlib.h library:
  
 `g++ -lz -o straw main.cpp straw.cpp`
 
-Users have also reported needing to use this flag to compile: `-std=c++11`
-This was not the case for us, but may depend on your system/version of g++.
+On Linux, you may need to use this flag to compile: `-std=c++11`
+
+`g++ -lz -std=c++11 -o straw main.cpp straw.cpp`
 
 # Running
 Usage: 
