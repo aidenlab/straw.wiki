@@ -9,6 +9,10 @@ On Linux, you may need to use this flag to compile: `-std=c++11`
 
 `g++ -lz -std=c++11 -o straw main.cpp straw.cpp`
 
+On Windows, we've compiled using Cygwin. Order matters, put the linking libraries last:
+
+`g++ -o straw main.cpp straw.cpp -lz -std=c++11`
+
 # Running
 Usage: 
    
