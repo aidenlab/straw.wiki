@@ -1,7 +1,7 @@
 We have compiled [binaries](https://github.com/theaidenlab/straw/tree/master/bin) for use on MacOS, Linux, and Windows. These have only been tested on our particular systems and may not work on yours; as always, your best bet is to compile the code directly on your system.
 
 # Usage
-The usage is the same across systems; [here are some examples](https://github.com/theaidenlab/straw/wiki/C-Plus-Plus#running).
+The usage is the same across systems; [here are some examples](https://github.com/theaidenlab/straw/wiki/CPP#running).
 
 # MacOS
 Download the binary file [straw](https://github.com/theaidenlab/straw/tree/master/bin/Mac/straw). Open a Terminal window and navigate to the folder where you downloaded it. Then run it via `./straw`
