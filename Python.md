@@ -1,5 +1,5 @@
 # Examples
-See the script [straw.py](https://github.com/theaidenlab/straw/blob/master/python/straw.py) for an example of how to call the C++.  The usage is the same as in C++, e.g.: 
+
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
    ```python
    import straw
@@ -31,6 +31,7 @@ See the script [straw.py](https://github.com/theaidenlab/straw/blob/master/pytho
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
+See the script [straw.py](https://github.com/theaidenlab/straw/blob/master/python/straw.py) for an example of how to print the results to a file.  
 # Read header
 See the file [read_hic_header.py](https://github.com/theaidenlab/straw/blob/master/python/read_hic_header.py) for a Python script that reads the header of a hic file and outputs the information (including resolutions).
 
