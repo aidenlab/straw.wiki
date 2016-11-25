@@ -38,12 +38,12 @@ See the file [read_hic_header.py](https://github.com/theaidenlab/straw/blob/mast
 # OLD: Compiling (Bootstrap version)
 These are old instructions and are no longer necessary.
 
-<em>Straw can be called from Python by using Boost <http://www.boost.org/>
+*Straw can be called from Python by using Boost <http://www.boost.org/>*
 
-The files [Jamroot](https://github.com/theaidenlab/straw/blob/master/python/Jamroot), [straw.py](https://github.com/theaidenlab/straw/blob/master/python/straw.py), and 
+*The files [Jamroot](https://github.com/theaidenlab/straw/blob/master/python/Jamroot), [straw.py](https://github.com/theaidenlab/straw/blob/master/python/straw.py), and 
 [main-python.cpp](https://github.com/theaidenlab/straw/blob/master/python/main-python.cpp) are used to hook the C++ to Python. 
 [main-python.cpp](https://github.com/theaidenlab/straw/blob/master/python/main-python.cpp) is essentially the same as 
-[main.cpp](https://github.com/theaidenlab/straw/blob/master/C++/main.cpp)
+[main.cpp](https://github.com/theaidenlab/straw/blob/master/C++/main.cpp)*
 
 1. Get Boost:  
   http://www.boost.org/doc/libs/1_61_0/more/getting_started/unix-variants.html#get-boost
