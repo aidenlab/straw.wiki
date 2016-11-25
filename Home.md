@@ -2,7 +2,7 @@
 <img src="https://github.com/theaidenlab/straw/wiki/images/straw2.png" alt="StrawLogo" align=center /> 
 </p>
 ---
-Straw is a **fast** implementation of reading/dump for .hic files that provides **programmatic access** to the matrices. It is currently primarily written in [C++](CPP), with support for [R](R) and [Python](Python). 
+Straw is a **fast** implementation of reading/dump for .hic files that provides **programmatic access** to the matrices. It is currently written in [C++](CPP) and [Python](Python), with support for [R](R). 
 
 You can [download binaries](Download) compiled for different systems.
 
