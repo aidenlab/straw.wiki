@@ -23,12 +23,12 @@ See the script [straw.py](https://github.com/theaidenlab/straw/blob/master/pytho
 
 * Extract all interchromosomal reads between chromosome 5 and chromosome 12 at 500 fragment resolution with VC (vanilla coverage) normalization:
    ```python
-   import straw_ext
+   import straw
 
    result = straw.straw("VC", "HIC001.hic", "5", "12", "FRAG", 500)
    # the values returned are in results
-   for i in range(len(bins.x)):
-      print bins.x[i], bins.y[i], bins.counts[i]
+   for i in range(len(result)):
+      print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
 # Read header
@@ -37,7 +37,7 @@ See the file [read_hic_header.py](https://github.com/theaidenlab/straw/blob/mast
 # OLD: Compiling (Bootstrap version)
 These are old instructions and are no longer necessary.
 
-*Straw can be called from Python by using Boost <http://www.boost.org/>
+<em>Straw can be called from Python by using Boost <http://www.boost.org/>
 
 The files [Jamroot](https://github.com/theaidenlab/straw/blob/master/python/Jamroot), [straw.py](https://github.com/theaidenlab/straw/blob/master/python/straw.py), and 
 [main-python.cpp](https://github.com/theaidenlab/straw/blob/master/python/main-python.cpp) are used to hook the C++ to Python. 
@@ -49,4 +49,4 @@ The files [Jamroot](https://github.com/theaidenlab/straw/blob/master/python/Jamr
 2. Compile bjam:  
   http://www.boost.org/doc/libs/1_49_0/more/getting_started/unix-variants.html#prepare-to-use-a-boost-library-binary
 (just do --with-libraries python)
-3. Type "bjam" in the directory with the files (assuming you've put boost and bjam in your path).*
+3. Type "bjam" in the directory with the files (assuming you've put boost and bjam in your path).</em>
