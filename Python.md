@@ -15,7 +15,7 @@
    ```python
    import straw
 
-   result = straw.straw("KR", "HIC001.hic", "1:1000000:7400000", "1:1000000:7400000", "BP", 25000)
+   result = straw.straw("KR", "HIC001.hic", "1:1000000:7500000", "1:1000000:7500000", "BP", 25000)
    # the values returned are in results
    for i in range(len(result)):
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
