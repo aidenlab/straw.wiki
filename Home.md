@@ -7,7 +7,7 @@ Straw is a **fast** implementation of reading/dump for .hic files that provides 
 You can [download binaries](Download) compiled for different systems.
 
 Straw works by reading the .hic file, finding the appropriate matrix and slice
-of data, and printing the text in sparse upper triangular format.  It is not as fully featured as the Java [Juicebox command line tools](http://aidenlab.org/commandlinetools/docs.html);
+of data, and printing the text in sparse upper triangular format.  It is not as fully featured as the Java [Juicebox command line tools](https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump);
 in particular, it doesn't store the pointer data for all the matrices, only
 the one queried. It also doesn't currently support reading from a URL rather
 than a local file. Future versions may look more like the Java implementation. 
