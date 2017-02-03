@@ -7,7 +7,7 @@
    result = straw.straw('NONE', 'HIC001.hic', 'X', 'X', 'BP', 1000000)
 
    # the values returned are in x / y / counts
-   for i in range(len(result)):
+   for i in range(len(result[0])):
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
@@ -17,7 +17,7 @@
 
    result = straw.straw("KR", "HIC001.hic", "1:1000000:7500000", "1:1000000:7500000", "BP", 25000)
    # the values returned are in results
-   for i in range(len(result)):
+   for i in range(len(result[0])):
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
@@ -27,7 +27,7 @@
 
    result = straw.straw("VC", "HIC001.hic", "5", "12", "FRAG", 500)
    # the values returned are in results
-   for i in range(len(result)):
+   for i in range(len(result[0])):
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
