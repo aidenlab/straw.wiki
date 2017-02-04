@@ -3,22 +3,21 @@
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
    ```python
    import straw
-
    result = straw.straw('NONE', 'HIC001.hic', 'X', 'X', 'BP', 1000000)
-
    # the values returned are in x / y / counts
    for i in range(len(result[0])):
       print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
-* Extract reads between 1MB and 7.5MB on chromosome 1 at 25KB resolution with KR (balanced) normalization:
+* Extract reads between 1MB and 7.5MB on chromosome 1 at 25KB resolution with KR (balanced) normalization and write to a file:
    ```python
    import straw
-
+   straw.printme("KR", "HIC001.hic", "1:1000000:7500000", "1:1000000:7500000", "BP", 25000, 'out.txt')
+   ```
+To get in an array:
+   ```python
+   import straw
    result = straw.straw("KR", "HIC001.hic", "1:1000000:7500000", "1:1000000:7500000", "BP", 25000)
-   # the values returned are in results
-   for i in range(len(result[0])):
-      print("{0}\t{1}\t{2}".format(result[0][i], result[1][i], result[2][i]))
    ```
 
 * Extract all interchromosomal reads between chromosome 5 and chromosome 12 at 500 fragment resolution with VC (vanilla coverage) normalization:
