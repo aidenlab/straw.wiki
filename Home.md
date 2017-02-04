@@ -13,7 +13,7 @@ the one queried, and currently we are only supporting matrices (not vectors).
 
 Future versions may look more like the Java implementation. 
 
-Special thanks to [Yue wu](https://github.com/mikeaalv) for the initial Python port.
+Special thanks to [Yue Wu](https://github.com/mikeaalv) for the initial Python port.
 
 For questions, please use
 [the Google Group](https://groups.google.com/forum/#!forum/3d-genomics).
