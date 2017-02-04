@@ -7,7 +7,7 @@ Straw is our API for **fast** data extraction for .hic files that provides **pro
 You can [download binaries](Download) compiled for different systems.
 
 Straw works by reading the .hic file, finding the appropriate matrix and slice
-of data, and printing the text in sparse upper triangular format.  It is not as fully featured as the Java [Juicebox command line tools](https://github.com/theaidenlab/juicebox/wiki/Extracting-data-from-.hic-files-with-dump);
+of data, and printing the text in sparse upper triangular format.  It is not as fully featured as the Java [Juicebox command line tools](https://github.com/theaidenlab/juicebox/wiki/Data-Extraction);
 in particular, it doesn't store the pointer data for all the matrices, only
 the one queried, and currently we are only supporting matrices (not vectors).
 
