@@ -1,3 +1,6 @@
+# Install
+Straw uses the [requests library](http://docs.python-requests.org/en/master/user/install/#install) for support of URLs.  Be sure it is installed.
+
 # Examples
 
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
