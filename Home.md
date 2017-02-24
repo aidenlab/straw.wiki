@@ -1,5 +1,5 @@
 <p align=center>
-<img src="https://github.com/theaidenlab/straw/wiki/images/Overview_graphic_straw.png" alt="StrawLogo" align=center /> 
+<img src="https://github.com/theaidenlab/straw/wiki/images/graphic_straw.png" alt="StrawLogo" align=center /> 
 </p>
 ---
 Straw is our API for **fast** data extraction for .hic files that provides **programmatic access** to the matrices. It is currently written in [C++](CPP) and [Python](Python), with support for [R](R). 
