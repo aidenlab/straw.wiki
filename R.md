@@ -17,3 +17,6 @@ In the above example, A is a data frame containing the counts information:
 5 5700000 17700000     11
 6 3000000 16500000     27
 ```
+
+# Troubleshooting #
+Please see this <a href="http://aidenlab.org/forum.html?place=msg%2F3d-genomics%2FsD2JOOoLBZw%2F3M1xgAlOBAAJ">forum post</a> for a solution to a compilation error that some users have experienced.
