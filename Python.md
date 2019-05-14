@@ -1,4 +1,10 @@
 # Install
+The easiest way to install is via pip:
+
+```
+ python3 -m pip install hic-straw
+```
+
 Straw uses the [requests library](http://docs.python-requests.org/en/master/user/install/#install) for support of URLs.  Be sure it is installed.
 
 # Examples
