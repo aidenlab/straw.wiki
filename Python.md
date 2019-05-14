@@ -7,7 +7,12 @@ The easiest way to install is via pip:
 
 Straw uses the [requests library](http://docs.python-requests.org/en/master/user/install/#install) for support of URLs.  Be sure it is installed.
 
-You can always see usage via `help(straw)`
+After importing, you can always see usage via `help(straw)`
+
+```
+import straw
+help(straw)
+```
 
 # Examples
 
