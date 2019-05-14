@@ -7,6 +7,8 @@ The easiest way to install is via pip:
 
 Straw uses the [requests library](http://docs.python-requests.org/en/master/user/install/#install) for support of URLs.  Be sure it is installed.
 
+You can always see usage via `help(straw)`
+
 # Examples
 
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
