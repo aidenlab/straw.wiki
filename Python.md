@@ -16,6 +16,8 @@ help(straw)
 
 # Examples
 
+See an example with Google Colab here: [notebook](https://aidenlab.gitbook.io/juicebox/accessing-raw-data)
+
 * Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
    ```python
    import straw
