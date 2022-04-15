@@ -27,13 +27,13 @@ Usage:
 straw <NONE/VC/VC_SQRT/KR> <hicFile> <chr1>[:x1:x2] <chr2>[:y1:y2] <BP/FRAG> <binsize>
 ```
 
-* Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
+Extract all reads on chromosome X at 1MB resolution with no normalization in local file "HIC001.hic" 
    
 ```bash
 straw NONE HIC001.hic X X BP 1000000
 ```
 
-* Extract reads between 1MB and 7.5MB on chromosome 1 at 25KB resolution with KR (balanced) normalization:
+Extract reads between 1MB and 7.5MB on chromosome 1 at 25KB resolution with KR (balanced) normalization:
 
 ```bash
 straw KR HIC001.hic 1:1000000:7400000 1:1000000:7400000 BP 25000
